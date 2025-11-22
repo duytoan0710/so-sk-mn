@@ -1,0 +1,5 @@
+{
+  "name": "Sổ sức khỏe mầm non",
+  "description": "A digital application to track a child's health and development information, inspired by Vietnamese health monitoring books. It includes sections for general information, vaccinations, growth monitoring with charts, and an AI health assistant.",
+  "requestFramePermissions": []
+}
